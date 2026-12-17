@@ -1,0 +1,28 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"wikibase-rdf-description": "Wikibase ہستیاں واسطے RDF میپنگ متعین کرݨ دی اجازت ݙیندا ہے",
+	"wikibase-rdf-mappings-toggler": "ٻئیاں اونٹولوجیاں نال میپنگ",
+	"wikibase-rdf-mappings-predicate-heading": "پریڈیکیٹ",
+	"wikibase-rdf-mappings-object-heading": "یوآرایل",
+	"wikibase-rdf-mappings-action-save": "بچاؤ",
+	"wikibase-rdf-mappings-action-remove": "ہٹاؤ",
+	"wikibase-rdf-mappings-action-cancel": "منسوخ",
+	"wikibase-rdf-mappings-action-edit": "لکھو",
+	"wikibase-rdf-mappings-action-add": "میپنگ شامل کرو",
+	"wikibase-rdf-save-mappings-invalid-mappings": "کجھ میپنگ جیڑھیاں تساں متعین کیتیاں ہن غلط ہن",
+	"wikibase-rdf-save-mappings-save-failed": "محفوظ کرݨ ناکام تھی ڳیا",
+	"wikibase-rdf-entity-id-invalid": "ہستی ID جیڑھی تساں متعین کیتی ہے غلط ہے",
+	"wikibase-rdf-permission-denied": "تہاکوں ایں ہستی دیاں میپنگ بدلݨ دی اجازت کائنی",
+	"wikibase-rdf-config-invalid": "غلط {{PLURAL:$1|پریڈیکیٹ|پریڈیکیٹ}}: $2۔ تہاݙیاں تبدیلیاں محفوظ کائنی تھئیاں۔",
+	"wikibase-rdf-config-list-intro": "ایہ ورقہ متعین کریندا ہے جو ٻئیاں اونٹولوجیاں نال میپنگ وچ کیڑھے پریڈیکیٹ ورتے ون٘ڄ سڳدن۔ ایہ فعالیت [https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:Wikibase_RDF Wikibase RDF توسیع] دا حصہ ہے۔",
+	"wikibase-rdf-config-list-heading": "منظور {{PLURAL:$1|پریڈیکیٹ|پریڈیکیٹ}}:",
+	"wikibase-rdf-config-list-empty": "کوئی پریڈیکیٹ متعین کائنی۔",
+	"wikibase-rdf-config-list-footer": "LocalSettings.php وچ متعین ہے، ایں ورقے راہیں تبدیل کائنی کیتا ون٘ڄ سڳدا۔",
+	"wikibase-rdf-property-edit-warning": "\"$1\" تے کلک کر تے تساں ٹرپل سٹور وچ مستقل بیان بݨیندے پئے ہو۔ مہربانی کر تے نوٹ کرو جو خاصیت وچ بعد دیاں کہیں وی تبدیلیاں واسطے پراݨیاں میپنگ صاف کرݨ کیتے ٹرپل سٹور ری سیٹ کرݨ دی لوڑ پوسی۔ ایہ شے میپنگ تے لاگو کائنی تھیندا",
+	"wikibase-rdf-property-edit-warning-acknowledge": "ایہ سنیہا ولا نہ ݙکھاؤ۔",
+	"special-mapping-predicates": "میپنگ پریڈیکیٹ"
+}
